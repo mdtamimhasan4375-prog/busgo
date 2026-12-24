@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search Buses — BusGo Travel</title><meta name="description" content="Compare AC, Non-AC, Sleeper and Business class coaches with a fare calendar, filters and sorts.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="buses">
+<div id="siteHeader"></div>
+
+<div class="page-hero"><div class="wrap"><p class="eyebrow">Search results</p><h1>Choose your coach</h1>
+<p>Every operator on your route, side by side — fares, timings, amenities and seats left, updated as counters sell.</p></div></div>
+<main class="wrap">
+<div class="card mb"><div class="search-grid">
+<div><label for="mFrom">From</label><select id="mFrom"></select></div>
+<button class="swap-btn" id="mSwap" title="Swap cities" aria-label="Swap cities">⇄</button>
+<div><label for="mTo">To</label><select id="mTo"></select></div>
+<div><label for="mDate">Date</label><input id="mDate" type="date"></div>
+<div><label for="mPax">Passengers</label><select id="mPax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+</div><div class="flex mt"><label style="margin:0">Coach type <select id="mClass" style="width:auto;display:inline-block"><option>Any coach</option><option>AC</option><option>Non-AC</option><option>Sleeper</option><option>Business Class</option></select></label>
+<button class="btn" id="mSearch">Search again</button>
+<button class="btn ghost" id="saveRouteBtn">♡ Save this route</button></div></div>
+<p class="eyebrow">Fare calendar — cheapest fare each day</p>
+<div class="fare-strip" id="fareStrip"></div>
+<div class="results-layout">
+<aside class="card filters"><h2 style="font-size:1.2rem">Filters</h2>
+<label for="sortSel">Sort by</label>
+<select id="sortSel"><option value="cheap">Cheapest first</option><option value="fast">Fastest first</option><option value="early">Earliest departure</option><option value="rated">Best rated</option></select>
+<h3>Coach type</h3>
+<label class="check"><input type="checkbox" class="f-type" value="AC"> AC</label>
+<label class="check"><input type="checkbox" class="f-type" value="Non-AC"> Non-AC</label>
+<label class="check"><input type="checkbox" class="f-type" value="Sleeper"> Sleeper</label>
+<label class="check"><input type="checkbox" class="f-type" value="Business Class"> Business Class (2:1)</label>
+<h3>Departure time</h3>
+<label class="check"><input type="checkbox" class="f-band" value="0-6"> Night (12 AM – 6 AM)</label>
+<label class="check"><input type="checkbox" class="f-band" value="6-12"> Morning (6 AM – 12 PM)</label>
+<label class="check"><input type="checkbox" class="f-band" value="12-18"> Afternoon (12 – 6 PM)</label>
+<label class="check"><input type="checkbox" class="f-band" value="18-24"> Evening (6 PM – 12 AM)</label>
+<h3>Max fare: <span id="fPriceVal">৳6,000</span></h3>
+<input type="range" id="fPrice" min="250" max="6000" step="50" value="6000">
+<h3>Amenities</h3><div id="fAmen"></div>
+<h3>Operator</h3><div id="fOperator"></div>
+<button class="btn ghost mt" id="clearFilters" style="width:100%">Clear all filters</button>
+<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+<h3>🔔 Price alert</h3>
+<p class="muted small">Tell us your target fare for this route and watch it in your dashboard.</p>
+<label for="alertPrice">Target fare (৳)</label><input id="alertPrice" type="number" min="100" step="50" placeholder="e.g. 900">
+<button class="btn small mt" id="alertBtn" style="width:100%">Set price alert</button>
+</aside>
+<div><p id="resultMeta" class="mb"></p><div id="results"></div>
+<div class="card"><h3>Good to know</h3><p class="muted">Fares include tolls and terminal charges. Boarding points and dropping points are chosen on the next step, along with meals, insurance and extra baggage. Ladies seats are marked pink on the seat map.</p></div>
+</div></div>
+</main>
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>

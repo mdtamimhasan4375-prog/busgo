@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bus Tickets Across Bangladesh — BusGo Travel</title><meta name="description" content="Search coaches between 16 Bangladesh cities, choose your exact seat, pay with bKash, Nagad or card and travel with an instant e-ticket.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="index">
+<div id="siteHeader"></div>
+
+<div class="hero"><img class="hero-bg" src="images/hero.jpg" alt="Coaches lined up at a terminal at dusk">
+<div class="wrap hero-inner"><p class="eyebrow">16 cities · 14 operators · fares in ৳</p>
+<h1>Every highway in Bangladesh,<br><span class="coral">one bus ride away.</span></h1>
+<p class="lead">Dhaka to Cox's Bazar overnight, Sylhet's tea gardens by morning, Bandarban's clouds by afternoon — compare every coach, pick your exact seat or berth, and board with an instant e-ticket.</p>
+<div class="search-card">
+<div class="search-grid">
+<div><label for="sFrom">From city</label><select id="sFrom"></select></div>
+<button class="swap-btn" id="sSwap" title="Swap cities" aria-label="Swap cities">⇄</button>
+<div><label for="sTo">To city</label><select id="sTo"></select></div>
+<div><label for="sDate">Journey date</label><input id="sDate" type="date"></div>
+<div><label for="sPax">Passengers</label><select id="sPax"><option value="1">1 passenger</option><option value="2">2 passengers</option><option value="3">3 passengers</option><option value="4">4 passengers</option><option value="5">5 passengers</option><option value="6">6 passengers</option></select></div>
+</div>
+<div class="flex mt"><label style="margin:0">Coach type <select id="sClass" style="width:auto;display:inline-block"><option>Any coach</option><option>AC</option><option>Non-AC</option><option>Sleeper</option><option>Business Class</option></select></label>
+<button class="btn" id="searchBtn" style="flex:1;min-width:210px">🔍 Search buses</button></div>
+<p class="error" id="searchErr"></p></div>
+<div id="recentSearches" class="mt"></div>
+</div></div>
+<main class="wrap">
+<div class="stats">
+<div class="stat"><b data-count="1850000" data-suffix="+">0</b><span>Tickets issued</span></div>
+<div class="stat"><b data-count="16">0</b><span>Cities served</span></div>
+<div class="stat"><b data-count="14">0</b><span>Coach operators</span></div>
+<div class="stat"><b data-count="24" data-suffix="/7">0</b><span>Support, day &amp; night</span></div></div>
+<section><div class="two-col"><div>
+<div class="section-head"><p class="eyebrow">Departure board</p><h2>Next coaches out of Dhaka</h2><p class="muted">The earliest departure on our busiest routes today. Tap Book to see every coach on the route.</p></div>
+<div class="board" id="liveBoard"></div></div>
+<div><img src="images/terminal.jpg" alt="Coach pulling into a covered terminal" style="border-radius:22px;height:100%;min-height:340px;width:100%;object-fit:cover"></div>
+</div></section>
+<section><div class="section-head"><p class="eyebrow">Popular routes</p><h2>Where Bangladesh is heading</h2><p class="muted">Lowest fare on each route shown; AC, Sleeper and Business class coaches run on every one.</p></div>
+<div class="grid" id="homeRoutes"></div><p class="mt"><a class="btn ghost" href="routes.html">All routes &amp; terminals</a></p></section>
+<section><div class="section-head"><p class="eyebrow">Fare drops</p><h2>This week's cheapest seats</h2></div>
+<div class="grid" id="cheapRow"></div><p class="mt"><a class="btn ghost" href="deals.html">All deals &amp; promo codes</a></p></section>
+<section><div class="two-col"><div><img src="images/interior.jpg" alt="Rows of blue coach seats" style="border-radius:22px;height:100%;min-height:360px;width:100%;object-fit:cover"></div>
+<div><div class="section-head"><p class="eyebrow">Why BusGo</p><h2>Built for the way Bangladesh travels</h2></div>
+<div class="card mb"><h3>🎟️ Exact seat, guaranteed</h3><p class="muted">Choose your seat or sleeper berth on the coach map — ladies seats, window seats, front rows. The seat you pick is the seat you get.</p></div>
+<div class="card mb"><h3>📱 bKash, Nagad &amp; card</h3><p class="muted">Pay the way you already pay for everything. Instant e-ticket with a BG- reference, by email and on screen.</p></div>
+<div class="card mb"><h3>🔁 Change &amp; cancel clearly</h3><p class="muted">Date changes and refunds with the exact amount shown before you confirm — no counter queues, no surprises.</p></div>
+<div class="card"><h3>⭐ GoPoints on every trip</h3><p class="muted">Earn points on every fare and turn them into money off the next journey. <a href="pricing.html">See BusGo Club</a>.</p></div>
+</div></div></section>
+<section><div class="section-head"><p class="eyebrow">Destinations</p><h2>Go somewhere beautiful</h2></div>
+<div class="grid" id="destGrid"></div></section>
+<section><div class="section-head"><p class="eyebrow">Travellers</p><h2>Stories from the road</h2></div>
+<div class="grid" id="testiGrid"></div></section>
+</main>
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>

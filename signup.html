@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create Account — BusGo Travel</title><meta name="description" content="Create a free BusGo Travel account for faster booking, GoPoints, saved routes and price alerts.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="signup">
+<div id="siteHeader"></div>
+
+<main class="wrap"><div class="auth-wrap"><div class="auth-card">
+<p class="eyebrow">Join BusGo</p><h1 style="font-size:2rem">Create your account</h1>
+<p class="muted">Faster booking, GoPoints on every trip, saved routes and passengers, and price alerts that watch fares for you.</p>
+<form id="signupForm">
+<label for="suName">Full name</label><input id="suName" placeholder="e.g. Farhana Rahman" autocomplete="name">
+<label for="suEmail">Email address</label><input id="suEmail" type="email" placeholder="you@example.com" autocomplete="email">
+<label for="suMobile">Mobile number</label><input id="suMobile" placeholder="01XXXXXXXXX" autocomplete="tel">
+<label for="suPass">Password</label><input id="suPass" type="password" placeholder="At least 8 characters" autocomplete="new-password">
+<label for="suPass2">Confirm password</label><input id="suPass2" type="password" placeholder="Repeat your password" autocomplete="new-password">
+<p class="error" id="suErr"></p>
+<button class="btn" type="submit" style="width:100%">Create account</button></form>
+<p class="muted mt">Already have an account? <a href="login.html">Log in</a>.</p>
+<p class="small muted">Your password is stored only as a salted hash in this browser and is never sent anywhere.</p>
+</div></div></main>
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>

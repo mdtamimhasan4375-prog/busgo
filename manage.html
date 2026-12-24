@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manage Booking — BusGo Travel</title><meta name="description" content="View your e-ticket, change the date or cancel with a clear refund quote using your BG- reference and mobile.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="manage">
+<div id="siteHeader"></div>
+
+<div class="page-hero"><div class="wrap"><p class="eyebrow">Manage booking</p><h1>Your trip, under your control</h1>
+<p>Enter your booking reference and the mobile number you booked with to view your ticket, change the date or cancel with the refund amount shown up front.</p></div></div>
+<main class="wrap"><div class="two-col"><div class="card">
+<h2>Find your booking</h2>
+<label for="mgRef">Booking reference</label><input id="mgRef" placeholder="BG-XXXXXX" style="text-transform:uppercase">
+<label for="mgMobile">Mobile number</label><input id="mgMobile" placeholder="01XXXXXXXXX">
+<p class="error" id="mgErr"></p>
+<button class="btn" id="mgBtn" style="width:100%">Find booking</button>
+<p class="muted small mt" id="mgHint"></p>
+<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+<h3>Refund policy</h3>
+<table><tr><th>When you cancel</th><th>Refund</th></tr>
+<tr><td>Over 48 hours before</td><td><b>90%</b></td></tr>
+<tr><td>24–48 hours before</td><td><b>75%</b></td></tr>
+<tr><td>12–24 hours before</td><td><b>50%</b></td></tr>
+<tr><td>6–12 hours before</td><td><b>25%</b></td></tr>
+<tr><td>Under 6 hours</td><td>No refund</td></tr></table>
+<p class="muted small">Date changes cost ৳100 (free for BusGo Go Plus and Go Pro up to 12 hours before departure).</p>
+</div><div><img src="images/platform.jpg" alt="Passengers at a coach terminal platform" style="border-radius:22px;width:100%;min-height:320px;object-fit:cover">
+<div class="card mt"><h3>Need a hand?</h3><p class="muted">Call <a href="tel:+8809612001133">09612-001133</a> any hour, or write to <a href="mailto:support@busgo.travel">support@busgo.travel</a> with your reference.</p></div>
+</div></div>
+<div id="mgResult" class="mt"></div></main>
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>
